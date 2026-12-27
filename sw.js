@@ -1,4 +1,4 @@
-const CACHE = 'product-entry-v1';
+const CACHE = 'product-entry-v2';
 const CORE = [
   './',
   './index.html',
@@ -7,7 +7,7 @@ const CORE = [
   './icon-512.png',
   './static/index.e8e070f7.css',
   './static/js/chunk-vendors.48dadcc4.js',
-  './static/js/index.566a1828.js',
+  './static/js/index.83619fdd.js',
   './static/js/pages-edit-edit.61c1fd74.js',
   './static/js/pages-index-index.df4fa5b3.js'
 ];
