@@ -1,4 +1,4 @@
-const CACHE = 'product-entry-v4';
+const CACHE = 'product-entry-v5';
 const CORE = [
   './',
   './index.html',
@@ -8,9 +8,9 @@ const CORE = [
   './static/index.e8e070f7.css',
   './static/zxing-browser.min.js',
   './static/js/chunk-vendors.48dadcc4.js',
-  './static/js/index.3511e1d7.js',
-  './static/js/pages-edit-edit.84e77aa7.js',
-  './static/js/pages-index-index.1e64c55a.js'
+  './static/js/index.7012f3bd.js',
+  './static/js/pages-edit-edit.a3ecaa0e.js',
+  './static/js/pages-index-index.26e94af8.js'
 ];
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting())));
 self.addEventListener('activate', event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim())));
