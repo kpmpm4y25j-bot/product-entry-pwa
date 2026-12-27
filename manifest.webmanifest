@@ -1,0 +1,15 @@
+{
+  "name": "商品录入",
+  "short_name": "商品录入",
+  "description": "离线商品录入、价格与库存管理",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f6",
+  "theme_color": "#0e766e",
+  "icons": [
+    {"src": "./icon-180.png", "sizes": "180x180", "type": "image/png"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
